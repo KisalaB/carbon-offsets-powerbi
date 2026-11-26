@@ -197,6 +197,8 @@ Ratio charts apply no minimum project count. This is a census of a registry, not
 
 Categories are removed only when they are not part of the question: the blank project type (an orphan record), and `Climate Action` and `Partnership for the Goals` from the technology matrix, both being near constant across every row and therefore carrying no variance.
 
+Two of the twenty type names are abbreviated on the matrix row labels, for width only: `Energy Efficiency - X` is shown as `EE X` and `Biomass, or Liquid Biofuel - X` as `Biofuel X`. The underlying values are the registry's own. Every row label carries its project count in the form `(n=...)`, which is how a two-project category and a two-thousand-project category are told apart without either being deleted.
+
 ---
 
 ## 7. Referential integrity
