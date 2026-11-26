@@ -27,6 +27,8 @@ Every goal, ranked by how often projects claim it. The three nature goals are hi
 
 The same claims split by project type. Tell me the technology and I can predict the goals.
 
+Row labels abbreviate the registry's own type names for width: `EE` is Energy Efficiency, `Biofuel` is Biomass or Liquid Biofuel. Each row carries its project count, so a six-project rate can be weighted against a two-thousand-project one on sight.
+
 ### 3. Project economics
 
 ![Scatter plot of credits issued against project count by technology, both axes logarithmic, above a bar chart of credits issued per project. Energy Efficiency Domestic is highlighted as an outlier at 2,018 projects and 177 million credits. Wind reaches 125 million credits from 380 projects. On credits per project Energy Efficiency Domestic falls to 87,867, sixth from last of the nineteen technologies that have issued anything.](exports/03-project-economics.png)
