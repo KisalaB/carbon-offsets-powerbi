@@ -1,0 +1,7 @@
+*.xlsx
+VROD-registry-files*
+~$*
+.pbix.bak
+
+# working notes, not part of the published work sample
+notes/
